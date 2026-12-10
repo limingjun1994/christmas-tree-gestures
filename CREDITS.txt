@@ -1,0 +1,5 @@
+Interactive Christmas Tree — gesture easter egg edition
+Original project by nobody-r: https://github.com/nobody-r/christmas-tree
+Based on source revision 1b322fbe58365b89d0a148be95a83080701df1d0.
+Music: Christmas by Ikson. Original visual design, media and third-party components retain their respective credits and rights.
+This independent edition adds the reindeer sleigh and fingertip meteor gestures and their pointer alternatives.
